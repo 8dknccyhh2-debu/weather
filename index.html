@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погода</title>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <p id="clock"></p>
+
+    <!-- <select id="city"></select>
+
+    <input type="text" id="search"> -->
+
+    <div>
+        <input id="search1" list="citiesList1" placeholder="Первый город">
+        <datalist id="citiesList1"></datalist>
+    </div>
+
+    <div>
+        <input id="search2" list="citiesList2" placeholder="Второй город">
+        <datalist id="citiesList2"></datalist>
+    </div>
+
+    <div>
+        <input id="search3" list="citiesList3" placeholder="Третий город">
+        <datalist id="citiesList3"></datalist>
+    </div>
+
+    <h2>Выберите вид деятельности</h2>
+
+    <select id="activity">
+        <option value="picnic">Пикник</option>
+        <option value="fishing">Рыбалка</option>
+        <option value="skiing">Катание на лыжах</option>
+    </select>
+
+    <div>
+        <button id="compareButton">Сравнить погоду</button>
+    </div>
+
+    <p id="message"></p>
+
+    <h2>Сравнение погодных условий</h2>
+
+    <div id="results"></div>
+
+    <h2>Рекомендация</h2>
+
+    <div id="recommendation">
+        Выберите три города и вид деятельности.
+    </div>
+
+</body>
+</html>
